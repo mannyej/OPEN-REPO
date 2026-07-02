@@ -1,0 +1,78 @@
+Date : 2026-07-02 11:15:50
+Directory : c:\Users\Nextech\PORTFOLIO
+Total : 41 files,  5159 codes, 74 comments, 825 blanks, all 6058 lines
+
+Languages
++------------+------------+------------+------------+------------+------------+
+| language   | files      | code       | comment    | blank      | total      |
++------------+------------+------------+------------+------------+------------+
+| PostCSS    |         11 |      3,057 |         41 |        514 |      3,612 |
+| JavaScript |         19 |      1,284 |         29 |        209 |      1,522 |
+| HTML       |         10 |        812 |          4 |         99 |        915 |
+| Markdown   |          1 |          6 |          0 |          3 |          9 |
++------------+------------+------------+------------+------------+------------+
+
+Directories
++--------------------------------------------------------+------------+------------+------------+------------+------------+
+| path                                                   | files      | code       | comment    | blank      | total      |
++--------------------------------------------------------+------------+------------+------------+------------+------------+
+| .                                                      |         41 |      5,159 |         74 |        825 |      6,058 |
+| . (Files)                                              |          3 |        697 |          9 |        118 |        824 |
+| animations                                             |          3 |        730 |          0 |        115 |        845 |
+| concepts                                               |          1 |         11 |          0 |          6 |         17 |
+| modules                                                |          8 |        645 |          8 |         66 |        719 |
+| pages                                                  |         25 |      3,070 |         57 |        517 |      3,644 |
+| pages (Files)                                          |         11 |      1,607 |         25 |        257 |      1,889 |
+| pages\css                                              |          6 |      1,262 |         28 |        201 |      1,491 |
+| pages\scripts                                          |          8 |        201 |          4 |         59 |        264 |
+| ui                                                     |          1 |          6 |          0 |          3 |          9 |
+| ui\default                                             |          1 |          6 |          0 |          3 |          9 |
++--------------------------------------------------------+------------+------------+------------+------------+------------+
+
+Files
++--------------------------------------------------------+------------+------------+------------+------------+------------+
+| filename                                               | language   | code       | comment    | blank      | total      |
++--------------------------------------------------------+------------+------------+------------+------------+------------+
+| c:\Users\Nextech\PORTFOLIO\animations\nav.css          | PostCSS    |        269 |          0 |         43 |        312 |
+| c:\Users\Nextech\PORTFOLIO\animations\projects.css     | PostCSS    |        207 |          0 |         35 |        242 |
+| c:\Users\Nextech\PORTFOLIO\animations\settings.css     | PostCSS    |        254 |          0 |         37 |        291 |
+| c:\Users\Nextech\PORTFOLIO\concepts\file-handler.js    | JavaScript |         11 |          0 |          6 |         17 |
+| c:\Users\Nextech\PORTFOLIO\index.css                   | PostCSS    |        444 |          4 |         75 |        523 |
+| c:\Users\Nextech\PORTFOLIO\index.html                  | HTML       |         85 |          0 |         19 |        104 |
+| c:\Users\Nextech\PORTFOLIO\index.js                    | JavaScript |        168 |          5 |         24 |        197 |
+| c:\Users\Nextech\PORTFOLIO\modules\apps.js             | JavaScript |        155 |          0 |          4 |        159 |
+| c:\Users\Nextech\PORTFOLIO\modules\audio.js            | JavaScript |         47 |          3 |          8 |         58 |
+| c:\Users\Nextech\PORTFOLIO\modules\elements.js         | JavaScript |         21 |          0 |          7 |         28 |
+| c:\Users\Nextech\PORTFOLIO\modules\nav_selector.js     | JavaScript |          9 |          0 |          7 |         16 |
+| c:\Users\Nextech\PORTFOLIO\modules\projectData.js      | JavaScript |        115 |          0 |          2 |        117 |
+| c:\Users\Nextech\PORTFOLIO\modules\typewriter.js       | JavaScript |         70 |          0 |          8 |         78 |
+| c:\Users\Nextech\PORTFOLIO\modules\win_anim.js         | JavaScript |          5 |          0 |          1 |          6 |
+| c:\Users\Nextech\PORTFOLIO\modules\window.js           | JavaScript |        223 |          5 |         29 |        257 |
+| c:\Users\Nextech\PORTFOLIO\pages\app-store.html        | HTML       |        126 |          0 |          9 |        135 |
+| c:\Users\Nextech\PORTFOLIO\pages\case-study.html       | HTML       |         67 |          0 |          8 |         75 |
+| c:\Users\Nextech\PORTFOLIO\pages\contacts.html         | HTML       |         18 |          0 |          7 |         25 |
+| c:\Users\Nextech\PORTFOLIO\pages\css\app-store.css     | PostCSS    |        227 |          0 |         37 |        264 |
+| c:\Users\Nextech\PORTFOLIO\pages\css\case-study.css    | PostCSS    |        180 |          0 |         29 |        209 |
+| c:\Users\Nextech\PORTFOLIO\pages\css\contacts.css      | PostCSS    |         61 |          4 |          9 |         74 |
+| c:\Users\Nextech\PORTFOLIO\pages\css\mastery.css       | PostCSS    |        148 |          0 |         25 |        173 |
+| c:\Users\Nextech\PORTFOLIO\pages\css\simple.css        | PostCSS    |        475 |         24 |         74 |        573 |
+| c:\Users\Nextech\PORTFOLIO\pages\css\skills.css        | PostCSS    |        171 |          0 |         27 |        198 |
+| c:\Users\Nextech\PORTFOLIO\pages\index.css             | PostCSS    |        621 |          9 |        123 |        753 |
+| c:\Users\Nextech\PORTFOLIO\pages\index.html            | HTML       |         21 |          2 |          6 |         29 |
+| c:\Users\Nextech\PORTFOLIO\pages\index.js              | JavaScript |        259 |         12 |         54 |        325 |
+| c:\Users\Nextech\PORTFOLIO\pages\mastery.html          | HTML       |         62 |          0 |          9 |         71 |
+| c:\Users\Nextech\PORTFOLIO\pages\projects.html         | HTML       |         50 |          0 |         11 |         61 |
+| c:\Users\Nextech\PORTFOLIO\pages\scripts\app-store.js  | JavaScript |         25 |          0 |          7 |         32 |
+| c:\Users\Nextech\PORTFOLIO\pages\scripts\case-study.js | JavaScript |         23 |          0 |          6 |         29 |
+| c:\Users\Nextech\PORTFOLIO\pages\scripts\contacts.js   | JavaScript |          0 |          0 |          1 |          1 |
+| c:\Users\Nextech\PORTFOLIO\pages\scripts\mastery.js    | JavaScript |         14 |          0 |          3 |         17 |
+| c:\Users\Nextech\PORTFOLIO\pages\scripts\projects.js   | JavaScript |         21 |          0 |          5 |         26 |
+| c:\Users\Nextech\PORTFOLIO\pages\scripts\settings.js   | JavaScript |         29 |          0 |          5 |         34 |
+| c:\Users\Nextech\PORTFOLIO\pages\scripts\simplified.js | JavaScript |         66 |          4 |         26 |         96 |
+| c:\Users\Nextech\PORTFOLIO\pages\scripts\skills.js     | JavaScript |         23 |          0 |          6 |         29 |
+| c:\Users\Nextech\PORTFOLIO\pages\settings.html         | HTML       |         93 |          0 |          7 |        100 |
+| c:\Users\Nextech\PORTFOLIO\pages\simple.html           | HTML       |        210 |          2 |         15 |        227 |
+| c:\Users\Nextech\PORTFOLIO\pages\skills.html           | HTML       |         80 |          0 |          8 |         88 |
+| c:\Users\Nextech\PORTFOLIO\ui\default\ATTRIBUTION.md   | Markdown   |          6 |          0 |          3 |          9 |
+| Total                                                  |            |      5,159 |         74 |        825 |      6,058 |
++--------------------------------------------------------+------------+------------+------------+------------+------------+
