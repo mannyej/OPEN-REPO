@@ -126,7 +126,7 @@ const apps = [
         windows_open: 0,
         default_size: {
             width: 500,
-            height: 500
+            height: 700
         }
     },
     {
