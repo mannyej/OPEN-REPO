@@ -151,7 +151,17 @@ const apps = [
             height: 500
         }
     },
-
+ {
+        title: "new",
+        icon: "./ui/default/document.png",
+        srcdoc: "",
+        src: "./new.html",
+        windows_open: 0,
+        default_size: {
+            width: 500,
+            height: 500
+        }
+    },
 
 ]
 

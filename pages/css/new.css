@@ -1,0 +1,67 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  /* Use a variable for the background */
+  background: rgb(20, 20, 20);
+  color: white;
+  font-family: monospace;
+  /* Smoothly transition the color change */
+  transition: background-color 1s ease;
+}
+
+@keyframes bg-glitch {
+  0%, 100% { filter: brightness(1); }
+  50% { filter: brightness(1.2) hue-rotate(10deg); }
+}
+
+#test {
+  font-size: 30px;
+  font-weight: bold;
+  position: relative;
+  text-transform: uppercase;
+}
+
+/* The trigger class */
+.glitch {
+  animation: glitch-main 0.1s linear infinite;
+  white-space: nowrap;
+}
+
+.glitch::before,
+.glitch::after {
+  content: attr(data-text);
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgb(20, 20, 20);
+  /* Allows the elements to overlap and shift aggressively */
+}
+
+.glitch::before {
+  color: cyan;
+  animation: glitch-stripes 0.2s infinite linear alternate-reverse;
+}
+
+.glitch::after {
+  color: magenta;
+  animation: glitch-stripes 0.3s infinite linear alternate-reverse;
+}
+
+@keyframes glitch-main {
+  0% { transform: translate(0); }
+  20% { transform: translate(-2px, 2px); }
+  40% { transform: translate(-2px, -2px); }
+  100% { transform: translate(0); }
+}
+
+@keyframes glitch-stripes {
+  0% { clip-path: inset(10% 0 80% 0); transform: translate(-5px, 2px); }
+  20% { clip-path: inset(40% 0 30% 0); transform: translate(5px, -2px); }
+  40% { clip-path: inset(70% 0 10% 0); transform: translate(-2px, 5px); }
+  60% { clip-path: inset(20% 0 60% 0); transform: translate(2px, -5px); }
+  100% { clip-path: inset(50% 0 40% 0); transform: translate(0); }
+}
