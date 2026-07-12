@@ -11,6 +11,10 @@ body {
   transition: background-color 1s ease;
 }
 
+::-webkit-scrollbar{
+    display: none;
+}
+
 @keyframes bg-glitch {
   0%, 100% { filter: brightness(1); }
   50% { filter: brightness(1.2) hue-rotate(10deg); }

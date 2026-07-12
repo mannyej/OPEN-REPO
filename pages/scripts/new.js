@@ -1,4 +1,7 @@
 const word = document.querySelector("#test");
+const audioTrack = new Audio("./audios/delirious.mp3");
+
+audioTrack.play()
 
 function shiftWord(target, mode = "partial", enableShift = true) {
   target.classList.remove("glitch");
